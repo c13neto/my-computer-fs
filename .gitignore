@@ -1,0 +1,29 @@
+# ==========================================
+# Nand2Tetris - Arquivos para Ignorar
+# ==========================================
+
+# 1. Arquivos de Sistema
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# 2. Instaladores e Arquivos Pesados
+*.zip
+*.rpm
+*.tar.gz
+*.exe
+
+# 3. Arquivos de Saída dos Simuladores (Outputs)
+# O simulador cria esses arquivos durante os testes. 
+# Não precisamos versioná-los, apenas o código fonte (.hdl, .asm, etc)
+*.out
+
+# 4. Configurações de Editores de Código (VS Code, etc)
+.vscode/
+.idea/
+
+# 5. Caches de Programação (Preparação para a Parte 2 do curso)
+# Se você for usar Python ou Java depois para fazer os compiladores
+__pycache__/
+*.pyc
+*.class
