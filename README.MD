@@ -30,9 +30,9 @@ Testes & Emulação: Nand2Tetris Software Suite (Java JRE)
 
 - [x] Projeto 01: Lógica Booleana (Portas lógicas básicas e multi-bit)
 
-- [ ] Projeto 02: Aritmética Booleana (Half/Full Adders e a Unidade Lógica Aritmética - ALU)
+- [x] Projeto 02: Aritmética Booleana (Half/Full Adders e a Unidade Lógica Aritmética - ALU)
 
-- [ ] Projeto 03: Lógica Sequencial (Flip-Flops, Registradores, RAM e Program Counter)
+- [x] Projeto 03: Lógica Sequencial (Flip-Flops, Registradores, RAM e Program Counter)
 
 - [ ] Projeto 04: Linguagem de Máquina (Programação em Assembly Hack)
 
